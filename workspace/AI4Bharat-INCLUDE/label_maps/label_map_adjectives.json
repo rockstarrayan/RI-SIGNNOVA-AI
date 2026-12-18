@@ -1,0 +1,13 @@
+{
+  "loud": 0,
+  "quiet": 1,
+  "happy": 2,
+  "long": 3,
+  "short": 4,
+  "biglarge": 5,
+  "smalllittle": 6,
+  "hot": 7,
+  "new": 8,
+  "good": 9,
+  "dry": 10
+}

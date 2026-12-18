@@ -1,0 +1,41 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.DS_Store
+
+# Dataset
+dataset/
+*.mp4
+*.mov
+*.avi
+*.zip
+
+# Generated keypoints and checkpoints
+workspace/keypoints/
+workspace/checkpoints/
+*.pth
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Nested Git repositories
+**/.git/
+
+# Python cache
+**/__pycache__/
+*.pyc
+
+# macOS
+**/.DS_Store
+
+# Temporary backup files
+*.backup
+*.before_adjectives
+
+# Dataset split files
+workspace/AI4Bharat-INCLUDE/train_test_paths/*.txt
